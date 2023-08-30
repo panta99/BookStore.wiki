@@ -7,4 +7,7 @@
 * Swagger specifikacija svakog endpointa sa opisom i statusnim kodovima  
 * Arhitektura - u skladu sa principima dobre prakse  
 * Detaljna serverska validacija svakog endpointa koji menja stanje sistema  
-* Paginacija i pretraga   
+* Paginacija i pretraga 
+# Funkcionalnosti po kontrolerima
+***
+  
