@@ -1,4 +1,4 @@
-# Skripta sa podacima iz baze podataka
+# Skripta sa podacima iz baze
 [Script](https://github.com/panta99/BookStore/blob/master/dbDataScriptNew.sql)
 # Podaci za logovanje
 Admin:  
