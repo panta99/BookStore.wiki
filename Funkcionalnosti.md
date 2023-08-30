@@ -12,5 +12,9 @@
 ***
 ## AuthController
 * Generisanje JWT tokena za korisnika
-* Brisanje tokena korisnika
-  
+* Brisanje tokena korisnika  
+## AuthorController
+* Pretraga autora
+* Dodavanje autora
+* Update autora
+* Delete autora
