@@ -18,3 +18,10 @@
 * Dodavanje autora
 * Update autora
 * Delete autora
+## BookController
+* Dohvatanje svih knjiga
+* Dohvatanje odredjene knjige sa svim detaljima
+* Dodavanje knjige
+* Update knjige
+* Dodavanje kolicine knjige na lageru
+* Brisanje knjige
