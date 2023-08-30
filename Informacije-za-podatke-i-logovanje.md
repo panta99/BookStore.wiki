@@ -1,5 +1,5 @@
 # Skripta sa podacima iz baze podataka
-[Script](https://github.com/panta99/BookStore/blob/master/dbDataScript.sql)
+[Script](https://github.com/panta99/BookStore/blob/master/dbDataScriptNew.sql)
 # Podaci za logovanje
 Admin:  
 Email: aleksapantic@gmail.com  
