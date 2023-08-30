@@ -10,4 +10,7 @@
 * Paginacija i pretraga 
 # Funkcionalnosti po kontrolerima
 ***
+## AuthController
+* Generisanje JWT tokena za korisnika
+* Brisanje tokena korisnika
   
