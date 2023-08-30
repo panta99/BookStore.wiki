@@ -19,7 +19,7 @@
 * Update autora
 * Delete autora
 ## BookController
-* Dohvatanje svih knjiga
+* Pretraga i dohvatanje svih knjiga i paginacija
 * Dohvatanje odredjene knjige sa svim detaljima
 * Dodavanje knjige
 * Update knjige
