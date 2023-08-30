@@ -1,4 +1,4 @@
 # Tema projekta
 Online prodavnica knjiga
 # Opis projekta
-Prodavnica je kreirana tako da sadrzi pregledanje knjiga, dodavanje u korpu, narucivanje, registraciju i logovanje
+Prodavnica je kreirana tako da sadrzi registraciju, ogovanje, pregledanje i pretragu knjiga, dodavanje u korpu, narucivanje
